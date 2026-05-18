@@ -1,0 +1,118 @@
+[
+  {
+    "uploadedCampaignId": 1775541415975,
+    "campaignName": "COLA",
+    "targetZone": "SECURITY",
+    "budget": 0,
+    "mediaType": "video",
+    "originalFileName": "Coca-Cola _ For Everyone _30.mp4",
+    "storedFileName": "1775541415949-Coca-Cola-_-For-Everyone-_30.mp4",
+    "mimeType": "video/mp4",
+    "sizeBytes": 3161544,
+    "fileUrl": "/uploads/videos/1775541415949-Coca-Cola-_-For-Everyone-_30.mp4",
+    "uploadedAt": "2026-04-07T05:56:55.975Z"
+  },
+  {
+    "uploadedCampaignId": 1775541101221,
+    "campaignName": "YOHE",
+    "targetZone": "SECURITY",
+    "budget": 4000,
+    "mediaType": "video",
+    "originalFileName": "You heard it right ð  KFC Value Burgers starting @69 - ekdum jhakaass!!!.mp4",
+    "storedFileName": "1775541101192-You-heard-it-right-ð-KFC-Value-Burgers-starting-@69---ekdum-jhakaass!!!.mp4",
+    "mimeType": "video/mp4",
+    "sizeBytes": 2291296,
+    "fileUrl": "/uploads/videos/1775541101192-You-heard-it-right-ð-KFC-Value-Burgers-starting-@69---ekdum-jhakaass!!!.mp4",
+    "uploadedAt": "2026-04-07T05:51:41.221Z"
+  },
+  {
+    "uploadedCampaignId": 1775475490540,
+    "campaignName": "Tvkkk",
+    "targetZone": "SECURITY",
+    "budget": 0,
+    "mediaType": "image",
+    "originalFileName": "1000013211.jpg",
+    "storedFileName": "1775475460604-1000013211.jpg",
+    "mimeType": "image/jpeg",
+    "sizeBytes": 5360853,
+    "fileUrl": "/uploads/images/1775475460604-1000013211.jpg",
+    "uploadedAt": "2026-04-06T11:38:10.540Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415976,
+    "campaignName": "Campa Kuding thempa irrunga",
+    "targetZone": "SECURITY",
+    "budget": 2001,
+    "mediaType": "image",
+    "originalFileName": "Media (3).jpg",
+    "fileUrl": "/uploads/images/1775635219006-Media_(3).jpg",
+    "mimeType": "image/jpeg",
+    "uploadedAt": "2026-04-08T08:00:19.012Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415977,
+    "campaignName": "YOGESH",
+    "targetZone": "CHECKIN",
+    "budget": 0,
+    "mediaType": "video",
+    "originalFileName": "Animated_UI_Design_with_Motion_Reference.mp4",
+    "fileUrl": "/uploads/images/1775714629392-Animated_UI_Design_with_Motion_Reference.mp4",
+    "mimeType": "video/mp4",
+    "uploadedAt": "2026-04-09T06:03:49.416Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415978,
+    "campaignName": "YOGESH",
+    "targetZone": "CHECKIN",
+    "budget": 2000,
+    "mediaType": "image",
+    "originalFileName": "View image.png",
+    "fileUrl": "/uploads/images/1775714685659-View_image.png",
+    "mimeType": "image/png",
+    "uploadedAt": "2026-04-09T06:04:45.665Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415979,
+    "campaignName": "DHarnish",
+    "targetZone": "BAGGAGE",
+    "budget": 0,
+    "mediaType": "video",
+    "originalFileName": "Recreating_UI_Design_and_Animation.mp4",
+    "fileUrl": "/uploads/images/1775715192568-Recreating_UI_Design_and_Animation.mp4",
+    "mimeType": "video/mp4",
+    "uploadedAt": "2026-04-09T06:13:12.574Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415980,
+    "campaignName": "TAMIL",
+    "targetZone": "SECURITY",
+    "budget": 3000,
+    "mediaType": "video",
+    "originalFileName": "The Legend New Saravana Stores - Diwali Television Ad (1).mp4",
+    "fileUrl": "/uploads/images/1775738791913-The_Legend_New_Saravana_Stores_-_Diwali_Television_Ad_(1).mp4",
+    "mimeType": "video/mp4",
+    "uploadedAt": "2026-04-09T12:46:32.003Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415981,
+    "campaignName": "TPF",
+    "targetZone": "SECURITY",
+    "budget": 0,
+    "mediaType": "image",
+    "originalFileName": "genie_ui_png.png",
+    "fileUrl": "/uploads/images/1776424504338-genie_ui_png.png",
+    "mimeType": "image/png",
+    "uploadedAt": "2026-04-17T11:15:04.389Z"
+  },
+  {
+    "uploadedCampaignId": 1775541415982,
+    "campaignName": "TVK",
+    "targetZone": "SECURITY",
+    "budget": 0,
+    "mediaType": "video",
+    "originalFileName": "Coca-Cola _ For Everyone _30.mp4",
+    "fileUrl": "/uploads/images/1779085266253-Coca-Cola___For_Everyone__30.mp4",
+    "mimeType": "video/mp4",
+    "uploadedAt": "2026-05-18T06:21:06.306Z"
+  }
+]

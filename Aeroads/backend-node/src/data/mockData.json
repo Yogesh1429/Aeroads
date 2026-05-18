@@ -1,0 +1,247 @@
+{
+  "zones": [
+    {
+      "zoneId": 1,
+      "zoneCode": "SECURITY",
+      "zoneName": "Security Zone",
+      "description": "Post check-in security screening area"
+    },
+    {
+      "zoneId": 2,
+      "zoneCode": "GATE",
+      "zoneName": "Gate Zone",
+      "description": "Gate waiting and boarding area"
+    },
+    {
+      "zoneId": 3,
+      "zoneCode": "CHECKIN",
+      "zoneName": "Check-in Zone",
+      "description": "Airline check-in counters"
+    },
+    {
+      "zoneId": 4,
+      "zoneCode": "BAGGAGE",
+      "zoneName": "Baggage Claim",
+      "description": "Arrival baggage belts area"
+    }
+  ],
+  "screens": [
+    {
+      "screenId": 101,
+      "screenCode": "SCR-SEC-01",
+      "zoneCode": "SECURITY",
+      "location": "Terminal 1 Security A",
+      "orientation": "landscape",
+      "isActive": true
+    },
+    {
+      "screenId": 102,
+      "screenCode": "SCR-SEC-02",
+      "zoneCode": "SECURITY",
+      "location": "Terminal 1 Security B",
+      "orientation": "portrait",
+      "isActive": true
+    },
+    {
+      "screenId": 201,
+      "screenCode": "SCR-GATE-01",
+      "zoneCode": "GATE",
+      "location": "Gate G01",
+      "orientation": "landscape",
+      "isActive": true
+    },
+    {
+      "screenId": 202,
+      "screenCode": "SCR-GATE-02",
+      "zoneCode": "GATE",
+      "location": "Gate G15",
+      "orientation": "landscape",
+      "isActive": true
+    },
+    {
+      "screenId": 203,
+      "screenCode": "SCR-GATE-03",
+      "zoneCode": "GATE",
+      "location": "Gate G30",
+      "orientation": "portrait",
+      "isActive": true
+    },
+    {
+      "screenId": 301,
+      "screenCode": "SCR-CHK-01",
+      "zoneCode": "CHECKIN",
+      "location": "Check-in Row C",
+      "orientation": "landscape",
+      "isActive": true
+    },
+    {
+      "screenId": 401,
+      "screenCode": "SCR-BAG-01",
+      "zoneCode": "BAGGAGE",
+      "location": "Belt 3 Arrivals",
+      "orientation": "landscape",
+      "isActive": true
+    }
+  ],
+  "campaigns": [
+    {
+      "campaignId": 1001,
+      "vendorId": 1,
+      "campaignName": "King Fisher Summer Promo",
+      "mediaType": "video",
+      "targetZone": "GATE",
+      "budget": 5000,
+      "status": "approved"
+    },
+    {
+      "campaignId": 1002,
+      "vendorId": 2,
+      "campaignName": "Coffee Morning Rush",
+      "mediaType": "image",
+      "targetZone": "SECURITY",
+      "budget": 2500,
+      "status": "approved"
+    },
+    {
+      "campaignId": 1003,
+      "vendorId": 3,
+      "campaignName": "TravelGo City Breaks",
+      "mediaType": "video",
+      "targetZone": "CHECKIN",
+      "budget": 3000,
+      "status": "pending"
+    }
+  ],
+  "slots": [
+    {
+      "slotId": 1,
+      "zoneCode": "SECURITY",
+      "screenCode": "SCR-SEC-01",
+      "startTime": "2026-04-10T10:00:00",
+      "endTime": "2026-04-10T11:00:00",
+      "availableMinutes": 15,
+      "status": "available",
+      "baseScore": 0.92
+    },
+    {
+      "slotId": 2,
+      "zoneCode": "SECURITY",
+      "screenCode": "SCR-SEC-02",
+      "startTime": "2026-04-10T14:00:00",
+      "endTime": "2026-04-10T15:00:00",
+      "availableMinutes": 25,
+      "status": "available",
+      "baseScore": 0.81
+    },
+    {
+      "slotId": 3,
+      "zoneCode": "GATE",
+      "screenCode": "SCR-GATE-01",
+      "startTime": "2026-04-10T10:00:00",
+      "endTime": "2026-04-10T11:00:00",
+      "availableMinutes": 15,
+      "status": "available",
+      "baseScore": 0.84
+    },
+    {
+      "slotId": 4,
+      "zoneCode": "GATE",
+      "screenCode": "SCR-GATE-02",
+      "startTime": "2026-04-10T14:00:00",
+      "endTime": "2026-04-10T15:00:00",
+      "availableMinutes": 25,
+      "status": "available",
+      "baseScore": 0.79
+    },
+    {
+      "slotId": 5,
+      "zoneCode": "GATE",
+      "screenCode": "SCR-GATE-03",
+      "startTime": "2026-04-10T18:00:00",
+      "endTime": "2026-04-10T20:00:00",
+      "availableMinutes": 20,
+      "status": "available",
+      "baseScore": 0.97
+    },
+    {
+      "slotId": 6,
+      "zoneCode": "CHECKIN",
+      "screenCode": "SCR-CHK-01",
+      "startTime": "2026-04-10T06:00:00",
+      "endTime": "2026-04-10T08:00:00",
+      "availableMinutes": 20,
+      "status": "available",
+      "baseScore": 0.88
+    },
+    {
+      "slotId": 7,
+      "zoneCode": "BAGGAGE",
+      "screenCode": "SCR-BAG-01",
+      "startTime": "2026-04-10T19:00:00",
+      "endTime": "2026-04-10T20:00:00",
+      "availableMinutes": 10,
+      "status": "available",
+      "baseScore": 0.74
+    }
+  ],
+  "passengerFlow": [
+    {
+      "zoneCode": "SECURITY",
+      "hour": 8,
+      "throughput": 340
+    },
+    {
+      "zoneCode": "SECURITY",
+      "hour": 10,
+      "throughput": 320
+    },
+    {
+      "zoneCode": "SECURITY",
+      "hour": 14,
+      "throughput": 180
+    },
+    {
+      "zoneCode": "GATE",
+      "hour": 10,
+      "throughput": 260
+    },
+    {
+      "zoneCode": "GATE",
+      "hour": 14,
+      "throughput": 240
+    },
+    {
+      "zoneCode": "GATE",
+      "hour": 18,
+      "throughput": 390
+    },
+    {
+      "zoneCode": "CHECKIN",
+      "hour": 6,
+      "throughput": 290
+    },
+    {
+      "zoneCode": "BAGGAGE",
+      "hour": 19,
+      "throughput": 220
+    }
+  ],
+  "proofOfPlay": [
+    {
+      "proofId": 1,
+      "campaignId": 1001,
+      "screenCode": "SCR-GATE-03",
+      "playedAt": "2026-04-10T18:10:00",
+      "durationSeconds": 20,
+      "status": "played"
+    },
+    {
+      "proofId": 2,
+      "campaignId": 1002,
+      "screenCode": "SCR-SEC-01",
+      "playedAt": "2026-04-10T10:15:00",
+      "durationSeconds": 15,
+      "status": "played"
+    }
+  ]
+}
